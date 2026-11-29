@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-11-28T18:49:56Z",
+  "fetched_at": "2026-11-29T00:27:53Z",
   "items": [
     {
-      "title": "pat freiermuth",
+      "title": "thunder vs bucks",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "20000+"
+      "traffic": "5000+"
     },
     {
-      "title": "um game",
+      "title": "uiw vs montana",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
+      "traffic": "1000+"
+    },
+    {
+      "title": "santa fe vs atl. nacional",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
       "traffic": "500+"
     },
     {
-      "title": "tua tagovailoa",
+      "title": "pacers vs bulls",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
+      "rank": 4,
       "traffic": "2000+"
     },
     {
-      "title": "retirement",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "5000+"
-    },
-    {
-      "title": "nm state vs middle tenn.",
+      "title": "ucla college football standings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
+      "traffic": "1000+"
+    },
+    {
+      "title": "chase sowell",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
       "traffic": "500+"
     },
     {
-      "title": "kansas state vs iowa state",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "5000+"
-    },
-    {
-      "title": "coastal carolina vs james madison",
+      "title": "duke women's basketball",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
       "traffic": "1000+"
     },
     {
-      "title": "kyle whittingham",
+      "title": "katy perry",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "2000+"
+      "traffic": "500+"
     },
     {
-      "title": "grambling st vs southern u",
+      "title": "loreal sarkisian",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
       "traffic": "1000+"
     },
     {
-      "title": "florida–florida state football rivalry",
+      "title": "penn state football roster",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "100000+"
+      "traffic": "200+"
     }
   ]
 }
