@@ -1,63 +1,63 @@
 {
   "source": "trends",
-  "fetched_at": "2026-11-29T00:27:53Z",
+  "fetched_at": "2026-11-29T08:37:36Z",
   "items": [
     {
-      "title": "thunder vs bucks",
+      "title": "aus vs eng",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
+      "traffic": "1000+"
+    },
+    {
+      "title": "el niño",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "500+"
+    },
+    {
+      "title": "ufc 335 fight card changes",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "100+"
+    },
+    {
+      "title": "la perle gta 6",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "100+"
+    },
+    {
+      "title": "weather winter storm warning",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
       "traffic": "5000+"
     },
     {
-      "title": "uiw vs montana",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "1000+"
-    },
-    {
-      "title": "santa fe vs atl. nacional",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "500+"
-    },
-    {
-      "title": "pacers vs bulls",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "2000+"
-    },
-    {
-      "title": "ucla college football standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "1000+"
-    },
-    {
-      "title": "chase sowell",
+      "title": "alexandra daddario",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "500+"
+      "traffic": "1000+"
     },
     {
-      "title": "duke women's basketball",
+      "title": "blake lively",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "katy perry",
+      "title": "fortnite ending",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
-    },
-    {
-      "title": "loreal sarkisian",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "1000+"
     },
     {
-      "title": "penn state football roster",
+      "title": "guardians of the galaxy",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "200+"
+    },
+    {
+      "title": "arsenal vs man city",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
       "traffic": "200+"
