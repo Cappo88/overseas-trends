@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-11-29T23:58:26Z",
+  "fetched_at": "2026-11-30T07:55:44Z",
   "items": [
     {
-      "title": "mike evans",
+      "title": "allison saul boulder city",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "5000+"
+      "traffic": "200+"
     },
     {
-      "title": "jacory croskey-merritt",
+      "title": "boss",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "ja morant",
+      "title": "delimitation bill",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "george kittle",
+      "title": "paul walker",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "5000+"
+      "traffic": "200+"
     },
     {
-      "title": "deebo samuel",
+      "title": "sunday post thanksgiving flight status",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "5000+"
+      "traffic": "200+"
     },
     {
-      "title": "red dead redemption 2",
+      "title": "iran news",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "5000+"
     },
     {
-      "title": "amy slaton",
+      "title": "kenley jansen",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "500+"
-    },
-    {
-      "title": "princess kate documentary",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "2000+"
     },
     {
-      "title": "h-1b visa",
+      "title": "russia news",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "500+"
+      "rank": 8,
+      "traffic": "1000+"
     },
     {
-      "title": "osa odighizuwa",
+      "title": "christchurch weather",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "200+"
+    },
+    {
+      "title": "aftershock",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "10000+"
     }
   ]
 }
