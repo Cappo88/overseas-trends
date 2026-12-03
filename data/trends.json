@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-02T08:47:15Z",
+  "fetched_at": "2026-12-03T11:19:13Z",
   "items": [
     {
-      "title": "australia vs england",
+      "title": "chad lowe",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "erin andrews tom brady",
+      "title": "dallas weather",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "1000+"
-    },
-    {
-      "title": "snowfall",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "100+"
-    },
-    {
-      "title": "aus vs eng",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "1000+"
-    },
-    {
-      "title": "kevin porter jr",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "100+"
-    },
-    {
-      "title": "britney spears",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "spotify wrapped 2026 release time",
+      "title": "recruiting rankings",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
+      "rank": 3,
       "traffic": "500+"
     },
     {
-      "title": "radio",
+      "title": "mstr",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
+      "rank": 4,
       "traffic": "100+"
     },
     {
-      "title": "seismic wave",
+      "title": "doodle",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
+      "rank": 5,
+      "traffic": "500+"
+    },
+    {
+      "title": "xrp price",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "500+"
+    },
+    {
+      "title": "houston weather",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "1000+"
+    },
+    {
+      "title": "pa lottery",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "hunting wives season 3",
+      "title": "ionq stock",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "100+"
+    },
+    {
+      "title": "ana de armas",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "100+"
     }
   ]
 }
