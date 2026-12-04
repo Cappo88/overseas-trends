@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-04T07:46:46Z",
+  "fetched_at": "2026-12-04T16:52:48Z",
   "items": [
     {
-      "title": "hilary duff",
+      "title": "scottie scheffler",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "qwen4",
+      "title": "resident evil requiem dlc",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "snowfall",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "100+"
-    },
-    {
-      "title": "kate winslet",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "100+"
-    },
-    {
-      "title": "chris evans",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
       "traffic": "200+"
     },
     {
-      "title": "black panther",
+      "title": "artavia",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "200+"
+    },
+    {
+      "title": "ll bean stores",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "500+"
+    },
+    {
+      "title": "jaime pressly",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "500+"
+    },
+    {
+      "title": "galatasaray vs rizespor",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "100+"
+      "traffic": "2000+"
     },
     {
-      "title": "salli newman",
+      "title": "galatasaray - rizespor",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "100+"
-    },
-    {
-      "title": "dispatch season 2",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "1000+"
     },
     {
-      "title": "cryptography",
+      "title": "health care fraud",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "10000+"
+      "rank": 8,
+      "traffic": "500+"
     },
     {
-      "title": "paris hilton",
+      "title": "nicolás maduro",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "500+"
+    },
+    {
+      "title": "wilfried nancy",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "500+"
     }
   ]
 }
