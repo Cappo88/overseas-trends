@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-03T11:19:13Z",
+  "fetched_at": "2026-12-04T07:46:46Z",
   "items": [
     {
-      "title": "chad lowe",
+      "title": "hilary duff",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "100+"
     },
     {
-      "title": "dallas weather",
+      "title": "qwen4",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "recruiting rankings",
+      "title": "snowfall",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "mstr",
+      "title": "kate winslet",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
       "traffic": "100+"
     },
     {
-      "title": "doodle",
+      "title": "chris evans",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "500+"
-    },
-    {
-      "title": "xrp price",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "500+"
-    },
-    {
-      "title": "houston weather",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "1000+"
-    },
-    {
-      "title": "pa lottery",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "ionq stock",
+      "title": "black panther",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
+      "rank": 6,
       "traffic": "100+"
     },
     {
-      "title": "ana de armas",
+      "title": "salli newman",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "100+"
+    },
+    {
+      "title": "dispatch season 2",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "1000+"
+    },
+    {
+      "title": "cryptography",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "10000+"
+    },
+    {
+      "title": "paris hilton",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "100+"
+      "traffic": "200+"
     }
   ]
 }
