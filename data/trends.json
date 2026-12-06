@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-06T03:52:45Z",
+  "fetched_at": "2026-12-06T13:15:03Z",
   "items": [
     {
-      "title": "ja morant",
+      "title": "jamie lee curtis",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "2000+"
+      "traffic": "500+"
     },
     {
-      "title": "donovan clingan",
+      "title": "apple tv",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
       "traffic": "500+"
     },
     {
-      "title": "scoot henderson",
+      "title": "martin kabrhel wsop pro am exclusion",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "cam spencer",
+      "title": "week 13 fantasy football rankings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "500+"
+      "traffic": "1000+"
     },
     {
-      "title": "trust",
+      "title": "glenn close",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "singer",
+      "title": "cbs evening news",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "5000+"
+      "traffic": "100+"
     },
     {
-      "title": "trailblazers",
+      "title": "f1 race",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "500+"
+      "traffic": "2000+"
     },
     {
-      "title": "illinois volleyball",
+      "title": "appletv",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "vergil ortiz",
+      "title": "collier wnba",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "john mulaney",
+      "title": "nfl week 13",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "1000+"
+      "traffic": "100+"
     }
   ]
 }
