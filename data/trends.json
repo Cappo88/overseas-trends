@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-08T04:15:23Z",
+  "fetched_at": "2026-12-08T16:32:38Z",
   "items": [
     {
-      "title": "george pickens",
+      "title": "barcelona - espanyol",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "1000+"
+      "traffic": "2000+"
     },
     {
-      "title": "jennifer garner",
+      "title": "2026 college football underperforming teams",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
-    },
-    {
-      "title": "drew lock injury",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "1000+"
-    },
-    {
-      "title": "hunter luepke",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "michele tafoya",
+      "title": "frank miller",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "5000+"
+    },
+    {
+      "title": "carey hart",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "500+"
+    },
+    {
+      "title": "andrew van ginkel",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "2000+"
     },
     {
-      "title": "zion williamson",
+      "title": "aircraft pilot",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "2000+"
+      "traffic": "500+"
     },
     {
-      "title": "charles bassey",
+      "title": "arkheron xbox game pass closure",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "500+"
+      "traffic": "1000+"
     },
     {
-      "title": "cole hutson",
+      "title": "bomber",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
+      "traffic": "1000+"
     },
     {
-      "title": "the rookie north",
+      "title": "bob huggins",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
       "traffic": "500+"
     },
     {
-      "title": "jesse arm",
+      "title": "al-gharafa vs al-nassr",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "10000+"
     }
   ]
 }
