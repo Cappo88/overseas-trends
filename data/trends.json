@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-09T02:29:34Z",
+  "fetched_at": "2026-12-09T16:23:49Z",
   "items": [
     {
-      "title": "kraken vs sharks",
+      "title": "d4vd",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "1000+"
     },
     {
-      "title": "chris rock",
+      "title": "palmeiras - toluca",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "1000+"
+      "traffic": "10000+"
     },
     {
-      "title": "kourtney kardashian",
+      "title": "earthquake sf",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "500+"
-    },
-    {
-      "title": "georgia vs duke",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "500+"
-    },
-    {
-      "title": "purdue vs wisconsin",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
       "traffic": "2000+"
     },
     {
-      "title": "paul george",
+      "title": "earthquake bay area",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "1000+"
+    },
+    {
+      "title": "michael j. fox tracy pollan",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "200+"
+    },
+    {
+      "title": "rivian stock",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "oakland vs arkansas",
+      "title": "rei sakamoto",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "1000+"
+      "traffic": "500+"
     },
     {
-      "title": "jason statham prime video release",
+      "title": "supreme court of the united states",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "stonestown shooting",
+      "title": "andrew tate",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "200+"
+      "traffic": "2000+"
     },
     {
-      "title": "zuby ejiofor",
+      "title": "chris weinke",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "500+"
     }
   ]
 }
