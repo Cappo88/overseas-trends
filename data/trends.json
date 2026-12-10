@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-09T16:23:49Z",
+  "fetched_at": "2026-12-10T06:45:59Z",
   "items": [
     {
-      "title": "d4vd",
+      "title": "amy poehler",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "palmeiras - toluca",
+      "title": "claudia sheinbaum",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "10000+"
+      "traffic": "100+"
     },
     {
-      "title": "earthquake sf",
+      "title": "tesla model 3",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "2000+"
+      "traffic": "100+"
     },
     {
-      "title": "earthquake bay area",
+      "title": "anime pixel legends codes",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "michael j. fox tracy pollan",
+      "title": "andrew scott",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "200+"
     },
     {
-      "title": "rivian stock",
+      "title": "fitness",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "200+"
-    },
-    {
-      "title": "rei sakamoto",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
       "traffic": "500+"
     },
     {
-      "title": "supreme court of the united states",
+      "title": "dafne keen",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "100+"
+    },
+    {
+      "title": "max purcell",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "andrew tate",
+      "title": "chris evans",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "2000+"
+      "traffic": "200+"
     },
     {
-      "title": "chris weinke",
+      "title": "turkish airlines",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "200+"
     }
   ]
 }
