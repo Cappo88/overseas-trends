@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-10T06:45:59Z",
+  "fetched_at": "2026-12-10T23:58:43Z",
   "items": [
     {
-      "title": "amy poehler",
+      "title": "blackhawks vs jets",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "200+"
+      "traffic": "2000+"
     },
     {
-      "title": "claudia sheinbaum",
+      "title": "geoff keighley",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "tesla model 3",
+      "title": "iowa men's basketball",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "100+"
+      "traffic": "10000+"
     },
     {
-      "title": "anime pixel legends codes",
+      "title": "cavaliers vs heat",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "200+"
+      "traffic": "5000+"
     },
     {
-      "title": "andrew scott",
+      "title": "pelicans vs nets",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "200+"
+      "traffic": "2000+"
     },
     {
-      "title": "fitness",
+      "title": "where to watch cruz azul vs chivas de guadalajara",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "dafne keen",
+      "title": "pistons vs 76ers",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "100+"
+      "traffic": "20000+"
     },
     {
-      "title": "max purcell",
+      "title": "pacers vs wizards",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "200+"
+      "traffic": "5000+"
     },
     {
-      "title": "chris evans",
+      "title": "bruins vs lightning",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "200+"
+      "traffic": "2000+"
     },
     {
-      "title": "turkish airlines",
+      "title": "penguins vs panthers",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "2000+"
     }
   ]
 }
