@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-10T23:58:43Z",
+  "fetched_at": "2026-12-11T14:53:05Z",
   "items": [
     {
-      "title": "blackhawks vs jets",
+      "title": "winston duke",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "2000+"
+      "traffic": "500+"
     },
     {
-      "title": "geoff keighley",
+      "title": "find my app police raid",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
+      "traffic": "1000+"
+    },
+    {
+      "title": "al kholood vs al-hilal",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "1000+"
+    },
+    {
+      "title": "rei sakamoto",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "iowa men's basketball",
+      "title": "wccftech",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
+      "rank": 5,
+      "traffic": "200+"
+    },
+    {
+      "title": "chess game",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
       "traffic": "10000+"
     },
     {
-      "title": "cavaliers vs heat",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "5000+"
-    },
-    {
-      "title": "pelicans vs nets",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "2000+"
-    },
-    {
-      "title": "where to watch cruz azul vs chivas de guadalajara",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "200+"
-    },
-    {
-      "title": "pistons vs 76ers",
+      "title": "al-qadsiah fc vs al fateh sc standings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "20000+"
+      "traffic": "2000+"
     },
     {
-      "title": "pacers vs wizards",
+      "title": "anya taylor-joy",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "5000+"
+      "traffic": "500+"
     },
     {
-      "title": "bruins vs lightning",
+      "title": "3x3",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "2000+"
+      "traffic": "1000+"
     },
     {
-      "title": "penguins vs panthers",
+      "title": "brad gerstner",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "2000+"
+      "traffic": "500+"
     }
   ]
 }
