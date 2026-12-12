@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-11T14:53:05Z",
+  "fetched_at": "2026-12-12T07:37:13Z",
   "items": [
     {
-      "title": "winston duke",
+      "title": "travel vaccine",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "500+"
     },
     {
-      "title": "find my app police raid",
+      "title": "price of gold today",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "al kholood vs al-hilal",
+      "title": "drew barrymore",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "rei sakamoto",
+      "title": "price of oil",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "200+"
+      "traffic": "5000+"
     },
     {
-      "title": "wccftech",
+      "title": "tickets",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
+      "traffic": "100+"
+    },
+    {
+      "title": "michael douglas",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "100+"
+    },
+    {
+      "title": "marvel movies",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
       "traffic": "200+"
     },
     {
-      "title": "chess game",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "10000+"
-    },
-    {
-      "title": "al-qadsiah fc vs al fateh sc standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "2000+"
-    },
-    {
-      "title": "anya taylor-joy",
+      "title": "aaron judge",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "3x3",
+      "title": "television",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "brad gerstner",
+      "title": "manchester city f.c.",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "100+"
     }
   ]
 }
