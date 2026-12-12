@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-12T07:37:13Z",
+  "fetched_at": "2026-12-12T23:58:25Z",
   "items": [
     {
-      "title": "travel vaccine",
+      "title": "serena williams",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "price of gold today",
+      "title": "depaul basketball",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
       "traffic": "200+"
     },
     {
-      "title": "drew barrymore",
+      "title": "bad day cameron diaz",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "price of oil",
+      "title": "magic vs 76ers",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "5000+"
+      "traffic": "10000+"
     },
     {
-      "title": "tickets",
+      "title": "tarleton state football",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "100+"
+      "traffic": "1000+"
     },
     {
-      "title": "michael douglas",
+      "title": "marcus spears",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "100+"
+      "traffic": "2000+"
     },
     {
-      "title": "marvel movies",
+      "title": "logging truck",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
       "traffic": "200+"
     },
     {
-      "title": "aaron judge",
+      "title": "marcus spears jr",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "television",
+      "title": "ncaa basketball rankings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "manchester city f.c.",
+      "title": "havana syndrome",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "100+"
+      "traffic": "500+"
     }
   ]
 }
