@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-14T22:18:29Z",
+  "fetched_at": "2026-12-15T16:41:32Z",
   "items": [
     {
-      "title": "i play rocky pulled theaters",
+      "title": "ncis cbs mark harmon news",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "jaguars schedule",
+      "title": "curt cignetti comments on sec",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "net stock",
+      "title": "sherrod brown",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "india us trade deal",
+      "title": "heidi klum avengers doomsday premiere",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "500+"
-    },
-    {
-      "title": "sabres",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "2000+"
-    },
-    {
-      "title": "ynw melly",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "500+"
-    },
-    {
-      "title": "best movies 2026",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "500+"
-    },
-    {
-      "title": "will hammond",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "airbnb",
+      "title": "south carolina gamecocks football",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
+      "rank": 5,
       "traffic": "5000+"
     },
     {
-      "title": "doge mass layoffs halt settlement",
+      "title": "bob woodward",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "200+"
+    },
+    {
+      "title": "superdrag",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "2000+"
+    },
+    {
+      "title": "avión",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "2000+"
+    },
+    {
+      "title": "australia",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "500+"
+    },
+    {
+      "title": "us housing market mortgage rates",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "1000+"
+      "traffic": "10000+"
     }
   ]
 }
