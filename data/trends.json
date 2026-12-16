@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-15T16:41:32Z",
+  "fetched_at": "2026-12-16T07:58:20Z",
   "items": [
     {
-      "title": "ncis cbs mark harmon news",
+      "title": "nvidia ceo jensen huang",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "200+"
+      "traffic": "5000+"
     },
     {
-      "title": "curt cignetti comments on sec",
+      "title": "anya taylor joy",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "sherrod brown",
+      "title": "hugh jackman",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "heidi klum avengers doomsday premiere",
+      "title": "nba trade rumors",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "200+"
-    },
-    {
-      "title": "south carolina gamecocks football",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "5000+"
-    },
-    {
-      "title": "bob woodward",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "200+"
-    },
-    {
-      "title": "superdrag",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "2000+"
-    },
-    {
-      "title": "avión",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "2000+"
-    },
-    {
-      "title": "australia",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "500+"
     },
     {
-      "title": "us housing market mortgage rates",
+      "title": "sa-w vs indw",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "200+"
+    },
+    {
+      "title": "wandavision",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "100+"
+    },
+    {
+      "title": "bear bachmeier",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "100+"
+    },
+    {
+      "title": "plummer",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "200+"
+    },
+    {
+      "title": "covid test",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "200+"
+    },
+    {
+      "title": "xqc",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "10000+"
+      "traffic": "100+"
     }
   ]
 }
