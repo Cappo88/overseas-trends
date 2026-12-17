@@ -1,63 +1,63 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-17T19:40:29Z",
+  "fetched_at": "2026-12-17T23:31:24Z",
   "items": [
     {
-      "title": "panathinaikos vs brighton",
+      "title": "blues vs bruins",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "1000+"
     },
     {
-      "title": "kawhi leonard",
+      "title": "red wings vs capitals",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "2000+"
+      "traffic": "1000+"
     },
     {
-      "title": "chris murphy",
+      "title": "kings vs penguins",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "200+"
+      "traffic": "1000+"
     },
     {
-      "title": "real ávila - real madrid",
+      "title": "flames vs lightning",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "5000+"
-    },
-    {
-      "title": "real ávila vs real madrid",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "2000+"
-    },
-    {
-      "title": "fleetwood vs everton",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "1000+"
-    },
-    {
-      "title": "ajax - getafe",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "1000+"
-    },
-    {
-      "title": "dan crenshaw",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "500+"
     },
     {
-      "title": "amc theatres",
+      "title": "kraken vs blue jackets",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "2000+"
+      "rank": 5,
+      "traffic": "500+"
     },
     {
-      "title": "when was the last time a presidential veto was overridden",
+      "title": "bill pullman",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "200+"
+    },
+    {
+      "title": "lauren boebert",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "200+"
+    },
+    {
+      "title": "mavericks vs 76ers",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "5000+"
+    },
+    {
+      "title": "trail blazers vs pacers",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "10000+"
+    },
+    {
+      "title": "when is secret wars coming out",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
       "traffic": "200+"
