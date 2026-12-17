@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-16T18:51:49Z",
+  "fetched_at": "2026-12-17T00:52:42Z",
   "items": [
     {
-      "title": "owen wilson",
+      "title": "bucks vs rockets",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "500+"
-    },
-    {
-      "title": "al-fayha vs al-nassr standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
       "traffic": "2000+"
     },
     {
-      "title": "riley green on ella langley",
+      "title": "ryan seacrest",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "1000+"
+    },
+    {
+      "title": "cowboy state daily",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "500+"
     },
     {
-      "title": "reus fcr vs real sociedad",
+      "title": "fbi",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "2000+"
+      "traffic": "200+"
     },
     {
-      "title": "reus fcr - real sociedad",
+      "title": "tesla full self-driving new release",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "50000+"
+      "traffic": "200+"
     },
     {
-      "title": "aek athens",
+      "title": "amen thompson",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "200+"
+      "traffic": "1000+"
     },
     {
-      "title": "dulles airport flights turbulence emergency",
+      "title": "duke vs ucla",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "1000+"
     },
     {
-      "title": "gvvv - feyenoord",
+      "title": "novena de aguinaldos colombia",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
+      "traffic": "500+"
+    },
+    {
+      "title": "anthony black",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
       "traffic": "200+"
     },
     {
-      "title": "girona - alavés",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "2000+"
-    },
-    {
-      "title": "lyondellbasell",
+      "title": "knicks vs pelicans",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "5000+"
+      "traffic": "10000+"
     }
   ]
 }
