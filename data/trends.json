@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-17T00:52:42Z",
+  "fetched_at": "2026-12-17T07:05:10Z",
   "items": [
     {
-      "title": "bucks vs rockets",
+      "title": "simu liu",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "2000+"
-    },
-    {
-      "title": "ryan seacrest",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "1000+"
-    },
-    {
-      "title": "cowboy state daily",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "500+"
-    },
-    {
-      "title": "fbi",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "tesla full self-driving new release",
+      "title": "abc7",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "100+"
+    },
+    {
+      "title": "ms marvel",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "100+"
+    },
+    {
+      "title": "gifts for dad",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "100+"
+    },
+    {
+      "title": "spacex",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "200+"
     },
     {
-      "title": "amen thompson",
+      "title": "uhaul",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "1000+"
-    },
-    {
-      "title": "duke vs ucla",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "1000+"
-    },
-    {
-      "title": "novena de aguinaldos colombia",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "500+"
-    },
-    {
-      "title": "anthony black",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "200+"
     },
     {
-      "title": "knicks vs pelicans",
+      "title": "spacex launch",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "500+"
+    },
+    {
+      "title": "xqc",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "100+"
+    },
+    {
+      "title": "covid test",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "100+"
+    },
+    {
+      "title": "sara duterte impeachment update",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "10000+"
+      "traffic": "500+"
     }
   ]
 }
