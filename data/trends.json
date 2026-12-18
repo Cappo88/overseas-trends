@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-17T23:31:24Z",
+  "fetched_at": "2026-12-18T05:03:07Z",
   "items": [
     {
-      "title": "blues vs bruins",
+      "title": "viola davis",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "1000+"
+      "traffic": "500+"
     },
     {
-      "title": "red wings vs capitals",
+      "title": "anya taylor-joy",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "1000+"
+      "traffic": "2000+"
     },
     {
-      "title": "kings vs penguins",
+      "title": "simu liu",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "1000+"
     },
     {
-      "title": "flames vs lightning",
+      "title": "indio falconer downey",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "500+"
-    },
-    {
-      "title": "kraken vs blue jackets",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "500+"
-    },
-    {
-      "title": "bill pullman",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "lauren boebert",
+      "title": "hayley atwell",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "200+"
+    },
+    {
+      "title": "h3 podcast",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "500+"
+    },
+    {
+      "title": "appletv",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
       "traffic": "200+"
     },
     {
-      "title": "mavericks vs 76ers",
+      "title": "chargers nfl standings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "5000+"
-    },
-    {
-      "title": "trail blazers vs pacers",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "10000+"
     },
     {
-      "title": "when is secret wars coming out",
+      "title": "adele de los santos",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "500+"
+    },
+    {
+      "title": "patrick stewart",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "1000+"
     }
   ]
 }
