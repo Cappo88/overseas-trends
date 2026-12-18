@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-18T05:03:07Z",
+  "fetched_at": "2026-12-18T11:10:03Z",
   "items": [
     {
-      "title": "viola davis",
+      "title": "pick 3",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
+      "traffic": "100+"
+    },
+    {
+      "title": "weather miami",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
       "traffic": "500+"
     },
     {
-      "title": "anya taylor-joy",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "2000+"
-    },
-    {
-      "title": "simu liu",
+      "title": "ms now",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "1000+"
     },
     {
-      "title": "indio falconer downey",
+      "title": "florida lottery",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "hayley atwell",
+      "title": "sydney fc",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "h3 podcast",
+      "title": "chris noth",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "appletv",
+      "title": "desean jackson",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "chargers nfl standings",
+      "title": "brad pitt",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "10000+"
-    },
-    {
-      "title": "adele de los santos",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "500+"
     },
     {
-      "title": "patrick stewart",
+      "title": "eng vs sa",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "100+"
+    },
+    {
+      "title": "melissa mccarthy",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "1000+"
+      "traffic": "200+"
     }
   ]
 }
