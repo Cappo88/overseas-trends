@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-18T11:10:03Z",
+  "fetched_at": "2026-12-18T17:40:05Z",
   "items": [
     {
-      "title": "pick 3",
+      "title": "pat murphy",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "weather miami",
+      "title": "blackhawks vs senators",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
+      "traffic": "2000+"
     },
     {
-      "title": "ms now",
+      "title": "playstation plus",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "1000+"
     },
     {
-      "title": "florida lottery",
+      "title": "cártel de jalisco nueva generación",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "sydney fc",
+      "title": "sinkhole brooklyn",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "chris noth",
+      "title": "uic basketball",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "desean jackson",
+      "title": "security clearance scheme",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "100+"
+      "traffic": "50000+"
     },
     {
-      "title": "brad pitt",
+      "title": "frosinone - lazio",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
       "traffic": "500+"
     },
     {
-      "title": "eng vs sa",
+      "title": "ming tsai",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "melissa mccarthy",
+      "title": "frosinone vs lazio",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "1000+"
     }
   ]
 }
