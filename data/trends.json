@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-19T14:00:37Z",
+  "fetched_at": "2026-12-19T18:15:26Z",
   "items": [
     {
-      "title": "college gameday today",
+      "title": "south carolina vs maryland",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "500+"
-    },
-    {
-      "title": "forecasters el nino winter predictions",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
       "traffic": "200+"
     },
     {
-      "title": "harvey barnes",
+      "title": "montana tech football",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "1000+"
+    },
+    {
+      "title": "virgil van dijk",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "sassuolo vs parma",
+      "title": "christian pulisic",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "nvidia investment returns by 2027",
+      "title": "flames vs panthers",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "2000+"
     },
     {
-      "title": "connections today",
+      "title": "taylor sheridan new streaming show",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "200+"
+      "traffic": "1000+"
     },
     {
-      "title": "belinda",
+      "title": "wsl",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "solstice 2026",
+      "title": "ferris state football game today",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "100+"
-    },
-    {
-      "title": "westminster academy choir",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "200+"
     },
     {
-      "title": "dewalt saw blade recall",
+      "title": "l.j. phillips jr.",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "2000+"
+    },
+    {
+      "title": "lj phillips",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "200+"
     }
   ]
 }
