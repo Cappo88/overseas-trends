@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-20T00:45:25Z",
+  "fetched_at": "2026-12-20T06:05:32Z",
   "items": [
     {
-      "title": "jesse palmer",
+      "title": "snow storm weather forecast",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "500+"
+      "traffic": "20000+"
     },
     {
-      "title": "nfl standings 2026",
+      "title": "smiths",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
-    },
-    {
-      "title": "jalen hurts injury",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "500+"
-    },
-    {
-      "title": "zach charbonnet",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "10000+"
-    },
-    {
-      "title": "byron murphy",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
       "traffic": "2000+"
     },
     {
-      "title": "christmas storm forecast",
+      "title": "thanos",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
+      "rank": 3,
       "traffic": "10000+"
     },
     {
-      "title": "steve sarkisian wife",
+      "title": "new zealand vs australia",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "2000+"
+    },
+    {
+      "title": "ted",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "200+"
+    },
+    {
+      "title": "sharks game",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "200+"
+    },
+    {
+      "title": "logan cooley",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "martin short",
+      "title": "joseph quinn",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "the walking dead",
+      "title": "miami running backs",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "bulls vs mavericks",
+      "title": "john mulaney",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "20000+"
+      "traffic": "200+"
     }
   ]
 }
