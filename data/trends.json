@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-20T21:27:03Z",
+  "fetched_at": "2026-12-21T01:08:00Z",
   "items": [
     {
-      "title": "cameron johnson",
+      "title": "nfl standings cowboys",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "2000+"
+      "traffic": "20000+"
     },
     {
-      "title": "lamar jackson",
+      "title": "broncos nfl standings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "2000+"
+      "traffic": "200000+"
     },
     {
-      "title": "lightning vs red wings",
+      "title": "nfl standings rams",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "500+"
+      "traffic": "5000+"
     },
     {
-      "title": "buccaneers injury",
+      "title": "netflix thriller streaming charts",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "2000+"
-    },
-    {
-      "title": "nfl draft order",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
       "traffic": "1000+"
     },
     {
-      "title": "jakobi lane",
+      "title": "lions schedule",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "2000+"
+    },
+    {
+      "title": "franklin arias",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "500+"
-    },
-    {
-      "title": "tampa bay injury",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "500+"
-    },
-    {
-      "title": "cameron jordan",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "chase brown",
+      "title": "skip bayless",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "2000+"
+      "rank": 7,
+      "traffic": "200+"
     },
     {
-      "title": "cowboys game today",
+      "title": "south carolina vs notre dame",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "20000+"
+    },
+    {
+      "title": "nfl games tonight",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "50000+"
+    },
+    {
+      "title": "russo brothers",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "2000+"
+      "traffic": "500+"
     }
   ]
 }
