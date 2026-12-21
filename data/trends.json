@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-21T08:44:19Z",
+  "fetched_at": "2026-12-21T18:50:43Z",
   "items": [
     {
-      "title": "trump immigration",
+      "title": "clavicular",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
+      "traffic": "500+"
+    },
+    {
+      "title": "usc upstate vs miami fl",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
       "traffic": "200+"
     },
     {
-      "title": "kelsey mitchell",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "christian bale",
+      "title": "jeff probst",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "mcu",
+      "title": "capitals vs maple leafs",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
+      "traffic": "2000+"
+    },
+    {
+      "title": "taika waititi",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "500+"
+    },
+    {
+      "title": "market",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "2000+"
+    },
+    {
+      "title": "adam schefter",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "500+"
+    },
+    {
+      "title": "rio ave vs benfica",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
       "traffic": "1000+"
     },
     {
-      "title": "influenza a",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "100+"
-    },
-    {
-      "title": "nvidia stock unusual market trend",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "200+"
-    },
-    {
-      "title": "galactus",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "100+"
-    },
-    {
-      "title": "ms marvel",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "100+"
-    },
-    {
-      "title": "is thor really dead in doomsday",
+      "title": "ap top 25",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "100+"
+      "traffic": "1000+"
     },
     {
-      "title": "remodeling",
+      "title": "jim cramer stock picks",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "500+"
     }
   ]
 }
