@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-22T16:38:42Z",
+  "fetched_at": "2026-12-22T21:52:29Z",
   "items": [
     {
-      "title": "diego maradona",
+      "title": "stony brook basketball",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "xavier miles",
+      "title": "liga portugal",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
       "traffic": "200+"
     },
     {
-      "title": "patriots veteran hurt kansas city",
+      "title": "nc central vs south carolina",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "5000+"
+      "traffic": "200+"
     },
     {
-      "title": "ralphe armstrong",
+      "title": "uc riverside vs ucla",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "1000+"
+      "traffic": "500+"
     },
     {
-      "title": "jerry o'connell",
+      "title": "derrick rose",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
+      "traffic": "200+"
+    },
+    {
+      "title": "binghamton vs syracuse",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
       "traffic": "1000+"
     },
     {
-      "title": "2027 fed rate hike forecast",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "500+"
-    },
-    {
-      "title": "verizon outage",
+      "title": "jared goff",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "500+"
-    },
-    {
-      "title": "darius slayton",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "500+"
-    },
-    {
-      "title": "william, prince of wales",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "2000+"
     },
     {
-      "title": "inapam",
+      "title": "joe buck",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "20000+"
+    },
+    {
+      "title": "tornado watch vs warning",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "1000+"
+    },
+    {
+      "title": "shilo sanders",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "500+"
     }
   ]
 }
