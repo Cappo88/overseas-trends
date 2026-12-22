@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-22T01:18:23Z",
+  "fetched_at": "2026-12-22T08:44:16Z",
   "items": [
     {
-      "title": "patriots schedule",
+      "title": "charlie kirk",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "5000+"
-    },
-    {
-      "title": "laura rutledge",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
       "traffic": "1000+"
     },
     {
-      "title": "joe buck and troy aikman",
+      "title": "paul atreides",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "100+"
+    },
+    {
+      "title": "latveria",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "2000+"
+      "traffic": "100+"
     },
     {
-      "title": "top 5 news",
+      "title": "deadpool",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "abc",
+      "title": "justicia",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "karl anthony towns",
+      "title": "casen carver",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "demario douglas",
+      "title": "snap",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "samuel alito",
+      "title": "stan lee",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "roxanne perez",
+      "title": "judge orders detainee freed seattle",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
       "traffic": "200+"
     },
     {
-      "title": "patriots record",
+      "title": "hayley atwell",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "200+"
     }
   ]
 }
