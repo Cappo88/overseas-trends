@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-23T08:42:49Z",
+  "fetched_at": "2026-12-23T16:29:19Z",
   "items": [
     {
-      "title": "centerpoint outage",
+      "title": "devin royal",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
+      "traffic": "5000+"
+    },
+    {
+      "title": "kelce reaction chiefs patriots game",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
       "traffic": "200+"
     },
     {
-      "title": "adria arjona",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "hotel",
+      "title": "werwulf",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "5000+"
     },
     {
-      "title": "coach",
+      "title": "schd dividend growth slowing",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
+      "traffic": "500+"
+    },
+    {
+      "title": "irs tax refunds 2027 forecast",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "500+"
+    },
+    {
+      "title": "disney+ marvel series after doomsday",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
       "traffic": "1000+"
     },
     {
-      "title": "kim kardashian",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "200+"
-    },
-    {
-      "title": "ibuprofen",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "200+"
-    },
-    {
-      "title": "covid test",
+      "title": "keke palmer",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "dallas cowboys waive super bowl wr",
+      "title": "ina garten",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "mcu",
+      "title": "al-ahli vs al-nassr",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "100+"
+      "traffic": "20000+"
     },
     {
-      "title": "letitia wright",
+      "title": "nancy sinatra frankie valli friendship",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "2000+"
     }
   ]
 }
