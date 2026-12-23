@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-23T02:07:15Z",
+  "fetched_at": "2026-12-23T08:42:49Z",
   "items": [
     {
-      "title": "channing tatum",
+      "title": "centerpoint outage",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "2000+"
+      "traffic": "200+"
     },
     {
-      "title": "sharks vs kraken",
+      "title": "adria arjona",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "celebrity deaths 2026",
+      "title": "hotel",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "500+"
+      "traffic": "5000+"
     },
     {
-      "title": "who died today",
+      "title": "coach",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "500+"
+      "traffic": "1000+"
     },
     {
-      "title": "cliff booth",
+      "title": "kim kardashian",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "200+"
     },
     {
-      "title": "ncis cast",
+      "title": "ibuprofen",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "sga",
+      "title": "covid test",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
       "traffic": "200+"
     },
     {
-      "title": "mel gibson",
+      "title": "dallas cowboys waive super bowl wr",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "tmz",
+      "title": "mcu",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "2000+"
+      "traffic": "100+"
     },
     {
-      "title": "golden knights vs ducks",
+      "title": "letitia wright",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "5000+"
+      "traffic": "200+"
     }
   ]
 }
