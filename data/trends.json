@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-22T21:52:29Z",
+  "fetched_at": "2026-12-23T02:07:15Z",
   "items": [
     {
-      "title": "stony brook basketball",
+      "title": "channing tatum",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "200+"
+      "traffic": "2000+"
     },
     {
-      "title": "liga portugal",
+      "title": "sharks vs kraken",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "nc central vs south carolina",
+      "title": "celebrity deaths 2026",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "uc riverside vs ucla",
+      "title": "who died today",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
       "traffic": "500+"
     },
     {
-      "title": "derrick rose",
+      "title": "cliff booth",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "200+"
     },
     {
-      "title": "binghamton vs syracuse",
+      "title": "ncis cast",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "jared goff",
+      "title": "sga",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
+      "traffic": "200+"
+    },
+    {
+      "title": "mel gibson",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "200+"
+    },
+    {
+      "title": "tmz",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
       "traffic": "2000+"
     },
     {
-      "title": "joe buck",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "20000+"
-    },
-    {
-      "title": "tornado watch vs warning",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "1000+"
-    },
-    {
-      "title": "shilo sanders",
+      "title": "golden knights vs ducks",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "5000+"
     }
   ]
 }
