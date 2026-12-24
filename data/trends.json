@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-24T02:24:24Z",
+  "fetched_at": "2026-12-24T10:06:12Z",
   "items": [
     {
-      "title": "mavericks vs kings",
+      "title": "history",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "2000+"
+      "traffic": "200+"
     },
     {
-      "title": "jude law",
+      "title": "jennifer aniston",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "nuggets vs lakers",
+      "title": "twilight",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "5000+"
+      "traffic": "100+"
     },
     {
-      "title": "love actually cast",
+      "title": "power outage near me",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "anthropic shadow company ai",
+      "title": "am",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "500+"
+      "traffic": "200+"
     },
     {
-      "title": "alperen sengun",
+      "title": "consumers energy",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "kalen deboer dl coach hire",
+      "title": "blade",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "amen thompson",
+      "title": "perth wildcats",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "sga",
+      "title": "las vegas weather",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
       "traffic": "200+"
     },
     {
-      "title": "clima para amanhã",
+      "title": "san diego",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "1000+"
+      "traffic": "100+"
     }
   ]
 }
