@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-24T10:06:12Z",
+  "fetched_at": "2026-12-24T17:13:21Z",
   "items": [
     {
-      "title": "history",
+      "title": "john wick star netflix thriller",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "200+"
     },
     {
-      "title": "jennifer aniston",
+      "title": "vijayakanth viyaskanth",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "twilight",
+      "title": "the view",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "power outage near me",
+      "title": "market close today",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "200+"
+      "traffic": "1000+"
     },
     {
-      "title": "am",
+      "title": "kamindu mendis",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "consumers energy",
+      "title": "chris jericho",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "blade",
+      "title": "jerome barkum",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "100+"
-    },
-    {
-      "title": "perth wildcats",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "500+"
-    },
-    {
-      "title": "las vegas weather",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "200+"
     },
     {
-      "title": "san diego",
+      "title": "metro",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "200+"
+    },
+    {
+      "title": "trabzonspor vs sebat gençlikspor",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "2000+"
+    },
+    {
+      "title": "john wayne",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "100+"
+      "traffic": "2000+"
     }
   ]
 }
