@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-25T17:37:58Z",
+  "fetched_at": "2026-12-25T22:44:42Z",
   "items": [
     {
-      "title": "michael irvin",
+      "title": "dj moore",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "500+"
+      "traffic": "2000+"
     },
     {
-      "title": "weather chicago",
+      "title": "austin reaves",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
-    },
-    {
-      "title": "nfl",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "200000+"
-    },
-    {
-      "title": "wemby",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
       "traffic": "1000+"
     },
     {
-      "title": "abc",
+      "title": "jaylen brown",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "5000+"
+      "rank": 3,
+      "traffic": "500+"
     },
     {
-      "title": "seth rollins",
+      "title": "broncos owner",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
+      "rank": 4,
+      "traffic": "500+"
+    },
+    {
+      "title": "dawson knox",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
       "traffic": "200+"
     },
     {
-      "title": "vbl codes",
+      "title": "walker kessler",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "1000+"
+    },
+    {
+      "title": "avengers darth vader comic 2027",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
       "traffic": "200+"
     },
     {
-      "title": "benihana",
+      "title": "dez bryant",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "2000+"
+      "traffic": "200+"
     },
     {
-      "title": "hagrid new harry potter",
+      "title": "vj edgecombe",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
       "traffic": "200+"
     },
     {
-      "title": "knicks game today",
+      "title": "james cook",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "5000+"
     }
   ]
 }
