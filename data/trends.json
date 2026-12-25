@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-25T10:13:53Z",
+  "fetched_at": "2026-12-25T17:37:58Z",
   "items": [
     {
-      "title": "versant power outages",
+      "title": "michael irvin",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "500+"
     },
     {
-      "title": "red",
+      "title": "weather chicago",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "sydney kings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "100+"
-    },
-    {
-      "title": "bel powley",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "200+"
-    },
-    {
-      "title": "nick frost",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "200+"
-    },
-    {
-      "title": "terremoto",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "5000+"
-    },
-    {
-      "title": "colston loveland",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "5000+"
-    },
-    {
-      "title": "history",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "500+"
     },
     {
-      "title": "star wars",
+      "title": "nfl",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "100+"
+      "rank": 3,
+      "traffic": "200000+"
     },
     {
-      "title": "coach",
+      "title": "wemby",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "1000+"
+    },
+    {
+      "title": "abc",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "5000+"
+    },
+    {
+      "title": "seth rollins",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "200+"
+    },
+    {
+      "title": "vbl codes",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "200+"
+    },
+    {
+      "title": "benihana",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "2000+"
+    },
+    {
+      "title": "hagrid new harry potter",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "200+"
+    },
+    {
+      "title": "knicks game today",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "2000+"
+      "traffic": "500+"
     }
   ]
 }
