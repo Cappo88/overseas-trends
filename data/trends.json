@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-24T22:44:47Z",
+  "fetched_at": "2026-12-25T02:59:32Z",
   "items": [
     {
-      "title": "arbys",
+      "title": "zach ertz",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "1000+"
+      "traffic": "500+"
     },
     {
-      "title": "new tesla models 2027",
+      "title": "chiquita canyon landfill",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "kieran culkin",
+      "title": "britain covey",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "seattle airport ice detention ruling",
+      "title": "galaxy s27 pro specs leak",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "purple alert",
+      "title": "jude law",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
+      "traffic": "1000+"
+    },
+    {
+      "title": "kaimi fairbairn",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
       "traffic": "500+"
     },
     {
-      "title": "jack smith",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "200+"
-    },
-    {
-      "title": "vince young",
+      "title": "pro bowl voting",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "tesla",
+      "title": "mike mcdaniel",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "5000+"
+      "traffic": "1000+"
     },
     {
-      "title": "will ferrell",
+      "title": "jean smart",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "2000+"
+      "traffic": "500+"
     },
     {
-      "title": "hong kong",
+      "title": "waffle house near me",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "500+"
     }
   ]
 }
