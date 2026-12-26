@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-25T22:44:42Z",
+  "fetched_at": "2026-12-26T02:53:37Z",
   "items": [
     {
-      "title": "dj moore",
+      "title": "andrew tate",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "2000+"
-    },
-    {
-      "title": "austin reaves",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
       "traffic": "1000+"
     },
     {
-      "title": "jaylen brown",
+      "title": "scott caan",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "500+"
+    },
+    {
+      "title": "jason myers",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "500+"
-    },
-    {
-      "title": "broncos owner",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "500+"
-    },
-    {
-      "title": "dawson knox",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
       "traffic": "200+"
     },
     {
-      "title": "walker kessler",
+      "title": "ty okada",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "2000+"
+    },
+    {
+      "title": "chris shula",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "2000+"
+    },
+    {
+      "title": "cam skattebo",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "1000+"
     },
     {
-      "title": "avengers darth vader comic 2027",
+      "title": "mixon",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "5000+"
     },
     {
-      "title": "dez bryant",
+      "title": "peso mexicano",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "200+"
+      "traffic": "2000+"
     },
     {
-      "title": "vj edgecombe",
+      "title": "robotaxi",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "200+"
+      "traffic": "2000+"
     },
     {
-      "title": "james cook",
+      "title": "quenton nelson",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "5000+"
+      "traffic": "200+"
     }
   ]
 }
