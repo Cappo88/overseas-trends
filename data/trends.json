@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-27T14:24:53Z",
+  "fetched_at": "2026-12-27T19:37:09Z",
   "items": [
     {
-      "title": "jack nicklaus",
+      "title": "patriots",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "200+"
+      "traffic": "50000+"
     },
     {
-      "title": "joão pedro",
+      "title": "russia ukraine war",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "jeff bezos",
+      "title": "damien lewis nfl",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "steeler game today",
+      "title": "flyers vs blackhawks",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "100+"
+      "traffic": "5000+"
     },
     {
-      "title": "joni ernst",
+      "title": "sean tucker",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
+      "traffic": "1000+"
+    },
+    {
+      "title": "cam heyward",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
       "traffic": "500+"
     },
     {
-      "title": "chris long",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "200+"
-    },
-    {
-      "title": "tgl schedule",
+      "title": "jordyn tyson",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "patriots injury report",
+      "title": "jacob rodriguez",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "100+"
+      "traffic": "1000+"
     },
     {
-      "title": "guardia nacional de méxico",
+      "title": "olave",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "livvy dunne",
+      "title": "jared verse",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "100+"
+      "traffic": "500+"
     }
   ]
 }
