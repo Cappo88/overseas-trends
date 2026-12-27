@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-27T07:00:44Z",
+  "fetched_at": "2026-12-27T14:24:53Z",
   "items": [
     {
-      "title": "snl tonight host",
+      "title": "jack nicklaus",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "200+"
     },
     {
-      "title": "california lottery",
+      "title": "joão pedro",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "seahawks no 6 seed chances",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "1000+"
-    },
-    {
-      "title": "sicario",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "shah rukh khan",
+      "title": "jeff bezos",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "2000+"
+      "rank": 3,
+      "traffic": "200+"
     },
     {
-      "title": "chadwick boseman",
+      "title": "steeler game today",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "100+"
+    },
+    {
+      "title": "joni ernst",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "500+"
+    },
+    {
+      "title": "chris long",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "landman season 3",
+      "title": "tgl schedule",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
       "traffic": "200+"
     },
     {
-      "title": "ben stiller",
+      "title": "patriots injury report",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "kendall jenner",
+      "title": "guardia nacional de méxico",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "will smith",
+      "title": "livvy dunne",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "100+"
     }
   ]
 }
