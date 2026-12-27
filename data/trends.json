@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-27T00:34:18Z",
+  "fetched_at": "2026-12-27T07:00:44Z",
   "items": [
     {
-      "title": "antonio williams",
+      "title": "snl tonight host",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
       "traffic": "200+"
     },
     {
-      "title": "ace bailey",
+      "title": "california lottery",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "blue jackets vs capitals",
+      "title": "seahawks no 6 seed chances",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "1000+"
     },
     {
-      "title": "fred warner",
+      "title": "sicario",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "nfl tonight",
+      "title": "shah rukh khan",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "2000+"
     },
     {
-      "title": "pistons vs bulls",
+      "title": "chadwick boseman",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "5000+"
-    },
-    {
-      "title": "suns vs mavericks",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "5000+"
-    },
-    {
-      "title": "michael burry",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "deontay wilder",
+      "title": "landman season 3",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
-      "traffic": "2000+"
+      "rank": 7,
+      "traffic": "200+"
     },
     {
-      "title": "best movies to stream right now",
+      "title": "ben stiller",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "500+"
+    },
+    {
+      "title": "kendall jenner",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "200+"
+    },
+    {
+      "title": "will smith",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "2000+"
+      "traffic": "200+"
     }
   ]
 }
