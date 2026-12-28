@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T05:58:56Z",
+  "checked_at": "2026-12-28T16:18:05Z",
   "sources": {
     "youtube": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "tiktok": {
       "ok": false,
-      "error": "RuntimeError: list 为空: {\"code\":40101,\"msg\":\"no permission\",\"request_id\":\"202612281358550E05D5CDC9087A701491\"}"
+      "error": "RuntimeError: list 为空: {\"code\":40101,\"msg\":\"no permission\",\"request_id\":\"20261229001805D300E543BF380E941FA5\"}"
     }
   }
 }
