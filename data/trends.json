@@ -1,63 +1,63 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-29T00:58:08Z",
+  "fetched_at": "2026-12-29T08:07:14Z",
   "items": [
     {
-      "title": "cam skattebo",
+      "title": "sofia vergara",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "donna mills",
+      "title": "mlb lockout",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "goliath on netflix",
+      "title": "mark ruffalo",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
+      "traffic": "100+"
+    },
+    {
+      "title": "ali larter",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "100+"
+    },
+    {
+      "title": "blue",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
       "traffic": "500+"
     },
     {
-      "title": "alamo bowl",
+      "title": "sf weather",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
+      "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "fox news cuba",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "1000+"
-    },
-    {
-      "title": "jj mccarthy",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "2000+"
-    },
-    {
-      "title": "dianna russini",
+      "title": "tom felton",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "notre dame vs pittsburgh",
+      "title": "el chapo",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "cheesehead tv",
+      "title": "2026 movies",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "digger",
+      "title": "la weather",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
       "traffic": "500+"
