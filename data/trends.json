@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-29T08:07:14Z",
+  "fetched_at": "2026-12-29T16:29:54Z",
   "items": [
     {
-      "title": "sofia vergara",
+      "title": "mike waltz",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "100+"
-    },
-    {
-      "title": "mlb lockout",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "mark ruffalo",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "100+"
-    },
-    {
-      "title": "ali larter",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "100+"
-    },
-    {
-      "title": "blue",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "500+"
-    },
-    {
-      "title": "sf weather",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "tom felton",
+      "title": "south africa vs india",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "1000+"
+    },
+    {
+      "title": "fidel castro daughter",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "1000+"
+    },
+    {
+      "title": "canelo unfinished business rematch",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "1000+"
+    },
+    {
+      "title": "ncis",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "1000+"
+    },
+    {
+      "title": "oregon football",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "2000+"
+    },
+    {
+      "title": "matt dinniman new book release",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "el chapo",
+      "title": "hollywood legend dies",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "100+"
+      "traffic": "20000+"
     },
     {
-      "title": "2026 movies",
+      "title": "emilie kiser",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "la weather",
+      "title": "kelly ripa",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "200+"
     }
   ]
 }
