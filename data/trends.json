@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-30T03:27:30Z",
+  "fetched_at": "2026-12-30T11:45:36Z",
   "items": [
     {
-      "title": "makhi hughes",
+      "title": "philomena lee",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "jared mccain",
+      "title": "power outages sacramento",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
+      "traffic": "200+"
+    },
+    {
+      "title": "nathan fillion",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "2000+"
+    },
+    {
+      "title": "kick",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
       "traffic": "500+"
     },
     {
-      "title": "samford vs alabama",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "200+"
-    },
-    {
-      "title": "tim hardaway jr",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "200+"
-    },
-    {
-      "title": "tim hardaway",
+      "title": "ali larter",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "vanderbilt basketball",
+      "title": "mongolian buddhist leader",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "200+"
+      "traffic": "1000+"
     },
     {
-      "title": "darius acuff",
+      "title": "anthony hill jr",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "200+"
+      "traffic": "100+"
     },
     {
-      "title": "katherine heigl",
+      "title": "dina ruiz",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "200+"
-    },
-    {
-      "title": "chicago bulls vs atlanta hawks",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "5000+"
     },
     {
-      "title": "baby pygmy hippo richmond zoo",
+      "title": "snowfall",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "100+"
+    },
+    {
+      "title": "princess kate",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "1000+"
+      "traffic": "200+"
     }
   ]
 }
