@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-31T00:59:13Z",
+  "fetched_at": "2026-12-31T07:52:56Z",
   "items": [
     {
-      "title": "youtube tv",
+      "title": "lake tahoe snow storm",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "5000+"
+      "traffic": "200+"
     },
     {
-      "title": "harry hamlin",
+      "title": "bar",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
-      "traffic": "2000+"
+      "traffic": "200+"
     },
     {
-      "title": "michael porter jr",
+      "title": "alix earle",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "joe rogan",
+      "title": "hotel",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "200+"
-    },
-    {
-      "title": "harry potter episode 3",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
-      "traffic": "200+"
-    },
-    {
-      "title": "duke vs georgia tech",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
-      "traffic": "1000+"
-    },
-    {
-      "title": "ryan seacrest face",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "200+"
-    },
-    {
-      "title": "tnt",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
       "traffic": "2000+"
     },
     {
-      "title": "anderson cooper",
+      "title": "new year's eve 2027",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
+      "rank": 5,
       "traffic": "1000+"
     },
     {
-      "title": "kansas vs west virginia",
+      "title": "market",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "10000+"
+    },
+    {
+      "title": "ravens vs bengals",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "100+"
+    },
+    {
+      "title": "aquaman",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "100+"
+    },
+    {
+      "title": "새해 전야",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "100+"
+    },
+    {
+      "title": "san diego",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "100+"
     }
   ]
 }
