@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-31T07:52:56Z",
+  "fetched_at": "2026-12-31T16:17:38Z",
   "items": [
     {
-      "title": "lake tahoe snow storm",
+      "title": "january social security payment schedule",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "bar",
+      "title": "stock",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 2,
+      "traffic": "500+"
+    },
+    {
+      "title": "appetizers for new years eve",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "alix earle",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "100+"
-    },
-    {
-      "title": "hotel",
+      "title": "jj gabriel",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "2000+"
+      "traffic": "500+"
     },
     {
-      "title": "new year's eve 2027",
+      "title": "upcoming green card changes 2027",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
       "traffic": "1000+"
     },
     {
-      "title": "market",
+      "title": "collision",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "10000+"
+      "traffic": "2000+"
     },
     {
-      "title": "ravens vs bengals",
+      "title": "covid news today",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "100+"
+      "traffic": "2000+"
     },
     {
-      "title": "aquaman",
+      "title": "jay leno",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "100+"
+      "traffic": "1000+"
     },
     {
-      "title": "새해 전야",
+      "title": "al-kholood club - al-hazm",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "100+"
+      "traffic": "500+"
     },
     {
-      "title": "san diego",
+      "title": "miniseries",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "100+"
+      "traffic": "1000+"
     }
   ]
 }
