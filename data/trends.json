@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2027-01-01T12:34:53Z",
+  "fetched_at": "2027-01-01T20:47:48Z",
   "items": [
     {
-      "title": "michael douglas",
+      "title": "college playoff bracket",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "200+"
-    },
-    {
-      "title": "u.s. cuba news",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "naomi judd",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "100+"
-    },
-    {
-      "title": "jeremiah smith nfl draft deadline",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 4,
-      "traffic": "200+"
-    },
-    {
-      "title": "millwall vs wolves",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 5,
       "traffic": "500+"
     },
     {
-      "title": "prince harry",
+      "title": "heisman trophy",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
+      "rank": 2,
       "traffic": "200+"
     },
     {
-      "title": "1980s shopping mall closing january",
+      "title": "dean butler",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "500+"
+    },
+    {
+      "title": "dick vitale",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 4,
+      "traffic": "500+"
+    },
+    {
+      "title": "flyers vs sharks",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 5,
+      "traffic": "2000+"
+    },
+    {
+      "title": "devils vs ducks",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 6,
+      "traffic": "1000+"
+    },
+    {
+      "title": "siena basketball",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
       "traffic": "500+"
     },
     {
-      "title": "is the stock market open today",
+      "title": "kyngstonn viliamu-asa",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "20000+"
+      "traffic": "500+"
     },
     {
-      "title": "hubert hurkacz",
+      "title": "the debut movie",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "200+"
+      "traffic": "500+"
     },
     {
-      "title": "ms rachel",
+      "title": "amanda serrano",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "100+"
+      "traffic": "500+"
     }
   ]
 }
