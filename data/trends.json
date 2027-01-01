@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2026-12-31T22:36:52Z",
+  "fetched_at": "2027-01-01T03:43:50Z",
   "items": [
     {
-      "title": "john david baker",
+      "title": "boye mafe",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "1000+"
-    },
-    {
-      "title": "s&p 500",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "5000+"
-    },
-    {
-      "title": "pete golding",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
       "traffic": "500+"
     },
     {
-      "title": "sam houston basketball",
+      "title": "keanu reeves",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "500+"
+    },
+    {
+      "title": "mario lopez",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "200+"
+    },
+    {
+      "title": "jason statham movies",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
       "traffic": "200+"
     },
     {
-      "title": "nets vs kings",
+      "title": "mike ditka",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "5000+"
+      "traffic": "200+"
     },
     {
-      "title": "marquette vs creighton",
+      "title": "matt damon",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
-      "traffic": "2000+"
-    },
-    {
-      "title": "is the rose bowl cancelled",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "10000+"
-    },
-    {
-      "title": "uconn vs xavier",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "1000+"
-    },
-    {
-      "title": "kerby joseph",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 9,
       "traffic": "500+"
     },
     {
-      "title": "cody williams",
+      "title": "drew carey",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "2000+"
+    },
+    {
+      "title": "james van der beek",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
+      "traffic": "2000+"
+    },
+    {
+      "title": "hayden panettiere",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 9,
+      "traffic": "2000+"
+    },
+    {
+      "title": "eric dane",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "200+"
+      "traffic": "2000+"
     }
   ]
 }
