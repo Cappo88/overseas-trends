@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2027-01-01T20:47:48Z",
+  "fetched_at": "2027-01-02T01:55:31Z",
   "items": [
     {
-      "title": "college playoff bracket",
+      "title": "celtics vs jazz",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
+      "traffic": "5000+"
+    },
+    {
+      "title": "josh hartnett",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
       "traffic": "500+"
     },
     {
-      "title": "heisman trophy",
+      "title": "january 2 2027 astrology forecast",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
+      "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "dean butler",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
-      "traffic": "500+"
-    },
-    {
-      "title": "dick vitale",
+      "title": "times square",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "500+"
+      "traffic": "200000+"
     },
     {
-      "title": "flyers vs sharks",
+      "title": "kat dennings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "2000+"
-    },
-    {
-      "title": "devils vs ducks",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 6,
       "traffic": "1000+"
     },
     {
-      "title": "siena basketball",
+      "title": "drew mcintyre",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 7,
-      "traffic": "500+"
+      "rank": 6,
+      "traffic": "200+"
     },
     {
-      "title": "kyngstonn viliamu-asa",
+      "title": "pickaxe mountain",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 7,
+      "traffic": "1000+"
+    },
+    {
+      "title": "chris hansen",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
       "traffic": "500+"
     },
     {
-      "title": "the debut movie",
+      "title": "christie brinkley",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
       "traffic": "500+"
     },
     {
-      "title": "amanda serrano",
+      "title": "flood",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "20000+"
     }
   ]
 }
