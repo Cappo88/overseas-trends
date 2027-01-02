@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2027-01-02T01:55:31Z",
+  "fetched_at": "2027-01-02T08:59:44Z",
   "items": [
     {
-      "title": "celtics vs jazz",
+      "title": "karbala",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
-      "traffic": "5000+"
-    },
-    {
-      "title": "josh hartnett",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "500+"
-    },
-    {
-      "title": "january 2 2027 astrology forecast",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 3,
       "traffic": "200+"
     },
     {
-      "title": "times square",
+      "title": "marlon",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
+      "traffic": "100+"
+    },
+    {
+      "title": "floyd mayweather",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 3,
+      "traffic": "500+"
+    },
+    {
+      "title": "tobacco",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "200000+"
+      "traffic": "5000+"
     },
     {
-      "title": "kat dennings",
+      "title": "gofundme",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "1000+"
+      "traffic": "100+"
     },
     {
-      "title": "drew mcintyre",
+      "title": "lil durk",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "pickaxe mountain",
+      "title": "cairns taipans",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
-      "traffic": "1000+"
+      "traffic": "200+"
     },
     {
-      "title": "chris hansen",
+      "title": "maria timofeeva",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 8,
-      "traffic": "500+"
+      "traffic": "100+"
     },
     {
-      "title": "christie brinkley",
+      "title": "insurance",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "500+"
+      "traffic": "2000+"
     },
     {
-      "title": "flood",
+      "title": "joseph baena",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "20000+"
+      "traffic": "500+"
     }
   ]
 }
