@@ -1,66 +1,66 @@
 {
   "source": "trends",
-  "fetched_at": "2027-01-02T08:59:44Z",
+  "fetched_at": "2027-01-02T16:09:23Z",
   "items": [
     {
-      "title": "karbala",
+      "title": "byu fans peach bowl behavior",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 1,
+      "traffic": "500+"
+    },
+    {
+      "title": "mateo pellegrino",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 2,
       "traffic": "200+"
     },
     {
-      "title": "marlon",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 2,
-      "traffic": "100+"
-    },
-    {
-      "title": "floyd mayweather",
+      "title": "nicolás maduro",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 3,
       "traffic": "500+"
     },
     {
-      "title": "tobacco",
+      "title": "al wasl vs al nasr",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 4,
-      "traffic": "5000+"
+      "traffic": "200+"
     },
     {
-      "title": "gofundme",
+      "title": "brest vs marseille",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 5,
-      "traffic": "100+"
+      "traffic": "200+"
     },
     {
-      "title": "lil durk",
+      "title": "jags game today",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 6,
       "traffic": "200+"
     },
     {
-      "title": "cairns taipans",
+      "title": "pokemon winds waves",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 7,
+      "traffic": "500+"
+    },
+    {
+      "title": "dawn staley",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "rank": 8,
       "traffic": "200+"
     },
     {
-      "title": "maria timofeeva",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "rank": 8,
-      "traffic": "100+"
-    },
-    {
-      "title": "insurance",
+      "title": "australian open",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 9,
-      "traffic": "2000+"
+      "traffic": "200+"
     },
     {
-      "title": "joseph baena",
+      "title": "bears game sunday",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "rank": 10,
-      "traffic": "500+"
+      "traffic": "200+"
     }
   ]
 }
